@@ -24,12 +24,21 @@
       "items": [
         {
           "name": "Chillies, aubergines and peppers",
-          "text": "Gardeners' World lists these, plus tomatoes, as the January sowings under cover. They are worth it only with heat and extra light. Clean pots and fresh peat-free seed compost reduce damping off."
+          "text": "Gardeners' World lists these, plus basil, as the January sowings under cover, and they are worth it only with heat and extra light. For chillies, sow two or three seeds per small pot of peat-free seed compost, cover them to their own depth with vermiculite and keep them in a heated propagator at about 21°C. Once they come up, take the lid off and turn the heat down to 16-18°C, ideally with a grow light so they do not stretch. Move them on when they are 2-3cm tall. Aubergines are sown the same way. Clean pots and fresh compost reduce damping off."
         },
         {
           "name": "Tomatoes",
           "crop": "tomatoes",
           "text": "A January sowing is for a heated greenhouse, not for plants that will live outside. Outdoor tomatoes are better sown from March. Early plants left on a windowsill become leggy long before they can be planted."
+        },
+        {
+          "name": "Onions from seed",
+          "crop": "onions",
+          "text": "Gardeners' World and the RHS both list January for onion seed, which gives a bigger choice of varieties than sets. Sow one seed per module of moist peat-free seed compost (two or three is fine, but the onions come out smaller) and keep the tray at 10-16°C on a bright windowsill or in a propagator. Harden the plants off in spring before planting out 5-10cm apart in rows 25-30cm apart. Sets, which are easier, go in later in spring."
+        },
+        {
+          "name": "Sweet peas",
+          "text": "Gardeners' World suggests sowing sweet peas about 6cm deep in 7cm pots, in peat-free seed compost with a little grit. They germinate at around 12°C, so a windowsill is enough and no propagator is needed. Move the seedlings to an unheated greenhouse or cold frame, pinch out the tips when they are about 10cm tall, and plant out from mid-spring."
         },
         {
           "name": "Broad beans",
@@ -67,8 +76,8 @@
           "text": "In milder areas, start chitting first and second earlies from late January. Stand the tubers eyes-up in a bright, frost-free place. Colder gardens can wait until February or early March. Planting itself is still weeks away."
         },
         {
-          "name": "Bare-root trees and fruit",
-          "text": "Gardeners' World puts the bare-root season from November to March. Plant only while the plants are dormant and the ground is neither frozen nor waterlogged. If you cannot plant, heel the roots into a pot of compost until conditions improve."
+          "name": "Bare-root trees, fruit bushes and canes",
+          "text": "Gardeners' World puts the bare-root season from November to March, and January is a good month for raspberry canes, apples, gooseberries and blackcurrants. Plant only while the plants are dormant and the ground is neither frozen nor waterlogged. Set each plant at the depth it grew before, using the soil tide mark on the stem as a guide, and water it in well. If you cannot plant, heel the roots into a pot of compost until conditions improve."
         }
       ]
     },
@@ -100,7 +109,12 @@
   "holdOff": [
     {
       "text": "Do not sow courgettes, runner beans, sweetcorn or outdoor tomatoes. They will be enormous, or dead, before the last frost.",
-      "crops": ["courgettes", "runner-beans", "sweetcorn", "tomatoes"]
+      "crops": [
+        "courgettes",
+        "runner-beans",
+        "sweetcorn",
+        "tomatoes"
+      ]
     },
     "Do not dig or plant into frozen or waterlogged soil. Wait for a dry spell."
   ],
@@ -116,6 +130,18 @@
       "answer": [
         "Yes, if the soil is workable, though mid-autumn to early winter is the better window. Use a variety sold for late planting if you can, and start cloves in modules if your soil is heavy and wet."
       ]
+    },
+    {
+      "question": "What can I sow in January in the UK?",
+      "answer": [
+        "Mainly crops that need a long season and some warmth: chillies, aubergines, basil, onions from seed, and sweet peas indoors. Broad beans can go into modules in a mild area. Almost everything else should wait until February or March, because low winter light makes seedlings thin and prone to damping off."
+      ]
+    },
+    {
+      "question": "How warm do chillies need to be in January?",
+      "answer": [
+        "Gardeners' World advises a heated propagator at about 21°C for germination, then 16-18°C once the seedlings are up, with a grow light if possible. Chillies do best when night-time temperatures stay at 15°C or above, so a cold windowsill at night is not ideal."
+      ]
     }
   ],
   "sources": [
@@ -123,7 +149,7 @@
       "publisher": "BBC Gardeners' World",
       "title": "What to plant in January",
       "url": "https://www.gardenersworld.com/plants/what-to-plant-january/",
-      "accessed": "11 October 2026"
+      "accessed": "23 December 2026"
     },
     {
       "publisher": "BBC Gardeners' World",
@@ -136,6 +162,13 @@
       "title": "How to grow potatoes",
       "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
       "accessed": "11 October 2026"
+    },
+    {
+      "publisher": "RHS",
+      "title": "How to grow onions",
+      "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+      "accessed": "23 December 2026"
     }
-  ]
+  ],
+  "updated": "2026-12-23"
 }

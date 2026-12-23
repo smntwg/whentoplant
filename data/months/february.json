@@ -45,6 +45,14 @@
           "name": "Lettuce",
           "crop": "lettuce",
           "text": "An early February sowing, planted out in early March under cloches, is the RHS route to the first outdoor leaves. A winter variety sown last autumn should already be ticking over under cover."
+        },
+        {
+          "name": "Chillies and aubergines",
+          "text": "Gardeners' World says February suits chillies only if you have a heated propagator, because most varieties need at least 21°C to germinate. Sow two or three seeds per small pot of peat-free seed compost, cover them to their own depth with vermiculite and take the propagator lid off once they come up. Move seedlings into 7.5cm pots when the first true leaves appear. Aubergines are sown the same way, and the earlier they go in, the longer their season."
+        },
+        {
+          "name": "Sweet peas",
+          "text": "Sow the seeds individually into biodegradable pots or cardboard tubes, so they can be planted out without disturbing the roots. Keep them in an unheated greenhouse or cold frame, and harden them off before planting out in April, according to Gardeners' World."
         }
       ]
     },
@@ -137,7 +145,7 @@
       "publisher": "BBC Gardeners' World",
       "title": "What to plant in February",
       "url": "https://www.gardenersworld.com/plants/what-to-plant-in-february/",
-      "accessed": "11 October 2026"
+      "accessed": "23 December 2026"
     },
     {
       "publisher": "RHS",
@@ -151,5 +159,6 @@
       "url": "https://www.rhs.org.uk/vegetables/leeks/grow-your-own",
       "accessed": "11 October 2026"
     }
-  ]
+  ],
+  "updated": "2026-12-23"
 }
